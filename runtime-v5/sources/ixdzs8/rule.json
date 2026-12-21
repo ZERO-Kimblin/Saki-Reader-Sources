@@ -1,0 +1,10 @@
+{
+  "id": "ixdzs8",
+  "kind": "novel",
+  "title": "爱下电子书",
+  "nativeNovel": {
+    "searchParam": "q",
+    "searchCards": ".l-info",
+    "searchTitle": "h3.bname a[href]"
+  }
+}
